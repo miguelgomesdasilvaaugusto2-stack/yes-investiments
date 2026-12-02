@@ -1,0 +1,148 @@
+.utilities {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+
+  text-align: center;
+  align-items: stretch;
+}
+.utilities__tittle {
+  font-family: "idiqlat", serif;
+  font-weight: 400;
+  font-size: 50px;
+
+  width: 100%;
+  margin: 0;
+}
+
+.utilities__list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  margin: 0;
+}
+.utilities__card {
+  display: inline-block;
+  width: 90%;
+  padding: 5px;
+  
+  border-radius: 25px;
+  cursor: pointer;
+  
+  border: 1px solid #0b5201;
+
+  transition:
+    background-color 0.5s ease,
+    transform 0.3s ease,
+    box-shadow 1s ease;
+  }
+  .utilities__card:hover {
+  background-color: #083a02;
+  transform: translateY(-50px);
+  box-shadow: 0 15px 25px;
+}
+
+.utilities__card-back {
+  display: none;
+
+  padding: 0 32px;
+  color: #ffffff;
+
+  transition: max-height 10s ease, opacity 0.3s ease;
+}
+.utilities__card:hover .utilities__card-back {
+  display: inline-block;
+}
+.utilities__card:hover .utilities__card-front {
+  display: none;
+}
+
+
+.component-content {
+  text-align: center;
+  
+  width: 100%;
+  height: 200px;
+}
+
+.component-content__tittle {
+  font-size: 40px;
+  font-weight: 1;
+}
+
+
+.pillar-system {
+  display: flex;
+  gap: 3%;
+}
+.pillar-system__pillar {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-align: center;
+
+  height: 200px;
+  width: 30%;
+  padding: 0 20px;
+  overflow-y: hidden;
+  
+  background-color: #118800;
+  color: white;
+  cursor: pointer;
+}
+.pillar-system__tittle {
+  font-family: serif;
+}
+
+.pillar-system__pillar-text {
+  opacity: 0;
+}
+.pillar-system__pillar:hover {
+  height: 250px;
+}
+.pillar-system__pillar:hover .pillar-system__pillar-text {
+  opacity: 1;
+}
+
+.testimonial {
+  max-width: 800px;
+  padding: 20px;
+
+  text-align: center;
+
+  border-radius: 8px;
+  border-left: 4px solid #118800;
+  border-bottom: 2px solid #118800;
+}
+.testimonial__star {
+  margin-bottom: 8px;
+  color: #ffff00;
+}
+.testimonial__text {
+  color: #374151;
+}
+.testimonial__author {
+  color: #111827;
+  font-size: 0.9rem;
+}
+
+
+@media (min-width: 1100px) {
+  .utilities {
+    height: 400px;
+  }
+  .utilities__list {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 3%;
+  }
+
+  .utilities__card {
+    width: 33%;
+  }
+}

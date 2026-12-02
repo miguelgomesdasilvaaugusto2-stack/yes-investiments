@@ -31,11 +31,6 @@ html {
   scroll-behavior: smooth;
 }
 
-:root {
-  --cor_principal: #21cf0a;
-  --cor_secundaria: #118800; /* Carlinhos green */
-}
-
 
 p, label, a {
   font-size: medium;
@@ -49,10 +44,26 @@ body {
 .global-logo {
   font-size: 54px;
   width: 30%;
-  color: var(--cor_principal);
+  color: #21cf0a;
   font-family: "Bangers", system-ui;
 }
 
+
+@keyframes spawn {
+  from {
+    transform: translateY(50px) scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+.spawn {
+  animation-name: spawn;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+}
 
 .navbar {
   display: flex;
@@ -79,7 +90,7 @@ body {
 }
 
 .navbar__link {
-  color: var(--cor_secundaria);
+  color: #118800;
   text-decoration: none;
 
   border-bottom: 2px solid transparent;
@@ -89,7 +100,7 @@ body {
     opacity 0.3s ease;
 }
 .navbar__link:hover {
-  border-color: var(--cor_secundaria);
+  border-color: #118800;
 }
 .navbar__link:active {
   transform: scale(0.75);
@@ -99,7 +110,6 @@ body {
 
 .hero {
   display: flex;
-  place-items: center;
 }
 
 .hero__content {
@@ -107,7 +117,7 @@ body {
   flex-direction: column;
   gap: 16px;
   
-  flex: 60%;
+  flex: 50%;
   
   padding: 0 5%;
 }
@@ -116,6 +126,7 @@ body {
   display: flex;
   flex-direction: column;
 
+  text-align: center;
   font-weight: 1000;
   font-size: 20px;
   color: #083a02;
@@ -157,10 +168,12 @@ body {
 }
 
 
-
 .hero__img {
   display: none;
-  flex: 40%;
+  flex: 50%;
+}
+.img-mask {
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 90%);
 }
 
 
@@ -172,9 +185,9 @@ body {
   text-align: center;
 
   height: 150px;
-  box-shadow: 0 0 25px var(--cor_principal);
+  box-shadow: 0 0 25px #21cf0a;
   
-  background: linear-gradient(180deg, #16bb00 30%, var(--cor_secundaria) 70%);
+  background: linear-gradient(180deg, #16bb00 30%, #118800 70%);
   color: #ffffff;
 }
 
@@ -196,6 +209,15 @@ body {
 
   p, label, a {
     font-size: 20px;
+  }
+
+  .hero__tittle {
+    text-align: left;
+  }
+
+  .hero__img {
+    display: block;
+    height: 40%;
   }
 }
 
