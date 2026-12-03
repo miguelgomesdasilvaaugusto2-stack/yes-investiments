@@ -59,11 +59,6 @@ body {
     opacity: 1;
   }
 }
-.spawn {
-  animation-name: spawn;
-  animation-timeline: view();
-  animation-range: entry 0% cover 40%;
-}
 .spawn--first-element {
   animation-name: spawn;
   animation-duration: 1.5s;
