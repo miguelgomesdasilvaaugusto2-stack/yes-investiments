@@ -110,6 +110,9 @@ body {
 
 .hero {
   display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 60vh;
 }
 
 .hero__content {
@@ -117,7 +120,7 @@ body {
   flex-direction: column;
   gap: 16px;
   
-  flex: 50%;
+  width: 50%;
   
   padding: 0 5%;
 }
@@ -170,7 +173,8 @@ body {
 
 .hero__img {
   display: none;
-  flex: 50%;
+  width: 30%;
+  height: 60%;
 }
 .img-mask {
   mask-image: linear-gradient(to bottom, #000 80%, transparent 90%);
@@ -217,7 +221,6 @@ body {
 
   .hero__img {
     display: block;
-    height: 40%;
   }
 }
 
