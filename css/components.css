@@ -30,18 +30,18 @@
   display: inline-block;
   width: 90%;
   padding: 5px;
-  
+
   border-radius: 25px;
   cursor: pointer;
-  
+
   border: 1px solid #0b5201;
 
   transition:
     background-color 0.5s ease,
     transform 0.3s ease,
     box-shadow 1s ease;
-  }
-  .utilities__card:hover {
+}
+.utilities__card:hover {
   background-color: #083a02;
   transform: translateY(-50px);
   box-shadow: 0 15px 25px;
@@ -53,7 +53,9 @@
   padding: 0 32px;
   color: #ffffff;
 
-  transition: max-height 10s ease, opacity 0.3s ease;
+  transition:
+    max-height 10s ease,
+    opacity 0.3s ease;
 }
 .utilities__card:hover .utilities__card-back {
   display: inline-block;
@@ -62,42 +64,43 @@
   display: none;
 }
 
-
 .component-content {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  
+
   width: 100%;
-  height: 40vh;
+  height: auto;
 }
 
 .component-content__tittle {
-  font-size: 80px;
+  font-size: 45px;
   font-weight: 1;
 }
 
-
 .pillar-system {
   display: flex;
-  align-items: flex-end;
-  gap: 3%;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px ;
 
   height: 70%;
   width: 100%;
+  padding: 0px;
 }
 .pillar-system__pillar {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  align-items: center;
 
   text-align: center;
 
-  height: 60px;
-  width: 30%;
+  width: 80%;
+  height: 240px;
   padding: 15px;
-  
+
   background-color: #118800;
   color: #fff;
   cursor: pointer;
@@ -111,10 +114,9 @@
 }
 
 .pillar-system__pillar-text {
-  visibility: hidden;
-  opacity: 0;
-
-  transition: opacity 0.9s ease, visiblity 0.5s ease;
+  transition:
+    opacity 0.9s ease,
+    visiblity 0.5s ease;
 }
 .pillar-system__pillar-text--ul {
   display: flex;
@@ -124,22 +126,10 @@
 
   text-align: left;
   list-style-type: none;
-  
+
   height: 80%;
   padding: 0px;
 }
-.pillar-system__pillar:hover .pillar-system__pillar-text {
-  visibility: visible;
-  opacity: 1;
-}
-
-.pillar-system__pillar:hover {
-  height: 240px;
-}
-
-
-
-
 
 .testimonial {
   max-width: 800px;
@@ -163,6 +153,11 @@
   font-size: 0.9rem;
 }
 
+@media (min-width: 700px) {
+  .pillar-system__pillar-text--ul {
+    font-size: 20px;
+  }
+}
 
 @media (min-width: 1100px) {
   .utilities {
@@ -176,5 +171,37 @@
 
   .utilities__card {
     width: 33%;
+  }
+
+  .component-content {
+    height: 40vh;
+  }
+  .component-content__tittle {
+    font-size: 80px;
+  }
+
+  .pillar-system {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+  .pillar-system__pillar {
+    width: 30%;
+    height: 60px;
+  }
+  .pillar-system__pillar-text {
+    visibility: hidden;
+    opacity: 0;
+  }
+  .pillar-system__pillar-text--ul {
+    font-size: 16px;
+  }
+
+  .pillar-system__pillar:hover .pillar-system__pillar-text {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .pillar-system__pillar:hover {
+    height: 240px;
   }
 }
