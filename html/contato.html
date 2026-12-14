@@ -6,6 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yes! - Contato</title>
 
+  <link rel="icon" href="../img/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="../img/apple_touch_logo.png">
+
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -27,64 +31,46 @@
   </header>
 
   <main id="inicio">
-    <section class="about-us">
-      <h2 class="about-us__tittle">Contato</h2>
-
-      <article class="about-us__content">
-        <h4>Conheça nossa página do Instagram</h4>
-        <a class="about-us__link" href="https://www.instagram.com/juanlanasilva?utm_source=qr&stkn=MWlqbmwwY2ljazZoZA=="
-          target="_blank">Acessar Instagram</a>
-
-        <h4>Nosso endereço</h4>
-        <a class="about-us__link"
-          href="https://www.bing.com/search?qs=AS&pq=etec+de+sumar&sk=CSYN1&sc=2-13&q=etec+de+sumar%C3%A9&cvid=608bbf06c06e4edbb9d6fb07e2fadf1e&gs_lcrp=EgRlZGdlKgcIABAAGPkHMgcIABAAGPkHMgYIARBFGDnSAQgzNjg4ajBqN6gCALACAA&FORM=ANNTA1&DAF0=1&PC=LCTS#&shtp=GetUrl&shid=a7d62d4f-e558-4f74-9da9-23d86572098d"
-          target="_blank">Ver localização</a>
+ 
+    <section class="contact-mobile">
+      <article>
+        <div>
+          <h2>Fale com a nossa equipe!</h2>
+        </div>
       </article>
+      <form action="mailto:miguelgomesdasilvaaugusto@gmail.com">
+        
+        <label for="name" class="contact__label">
+          Nome:
+          <input type="text" id="name" maxlength="100" required class="contact__input">
+        </label>
+        
+        <label for="email" class="contact__label">
+          Email:
+          <input type="email" id="email" maxlength="150" required class="contact__input">
+        </label>
+        
+        <label for="city" class="contact__label">
+          Cidade:
+          <input type="text" id="city" maxlength="100" required class="contact__input">
+        </label>
 
-      <article class="about-us__content">
-        <h4>Envie um email para nós</h4>
-        <a class="about-us__link" href="mailto:miguelgomesdasilvaaugusto@gmail.com&body=Digite20%sua20%mensagem"
-          target="_blank">Enviar email no gmail</a>
+        <label for="feedback" class="contact__label">
+          Comentário:
+        <textarea id="feedback" placeholder="Deixe seu comentário aqui!"></textarea>
+        </label>
 
-        <a class="about-us__link" href="mailto:miguel.augusto01@aluno.cps.sp.gov.br&body=Digite20%sua20%mensagem"
-          target="_blank">Enviar email no outlook</a>
+        <button type="submit">Enviar</button>
+      
+      </form>
+      <article>
+        <img src="../img/whatsapp.png" alt="Nos mande mensagem no Whatsapp!" class="contact__logos">
+        <img src="../img/youtube .png" alt="Se inscreva no nosso canal do Youtube!" class="contact__logos">
+        <img src="../img/x.png" alt="Nos siga no X!" class="contact__logos">
+        <img src="../img/facebook.png" alt="Nos siga no Facebook!" class="contact__logos">
+        <img src="../img/instagram.png" alt="Nos siga no Instagram!" class="contact__logos">
       </article>
     </section>
-
-    <aside class="extra">
-      <h3>Procura um emprego?</h3>
-      <p>
-        Na Yes! você pode encontrar o seu! Basta responder um formulário para
-        receber informações da entrevista no seu email.
-      </p>
-
-      <form>
-        <div class="campo">
-          <label for="nome" name="nome">Nome:</label>
-          <input type="text" id="nome" placeholder="Digite seu nome" required />
-        </div>
-
-        <div class="campo">
-          <label for="email" name="email">Email:</label> <br />
-          <input type="email" id="email" placeholder="Digite seu email" required />
-        </div>
-
-        <div class="campo">
-          <label for="categoria">Digite qual emprego procura</label>
-          <select id="categoria" name="emprego" required>
-            <option value="" disabled selected>Selecione uma opção...</option>
-            <option value="Gerenciador de banco de dados">
-              Gerenciador de banco de dados
-            </option>
-            <option value="Operador Back-end">Operador Back-end</option>
-            <option value="Operador Front-end">Operador Front-end</option>
-            <option value="Secretário">Secretário</option>
-          </select>
-        </div>
-
-        <button type="submit">Enviar formulário</button>
-      </form>
-    </aside>
 
   </main>
   <footer class="default-footer">
