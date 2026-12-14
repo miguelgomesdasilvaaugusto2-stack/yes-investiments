@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="../css/style.css" />
 
   <link rel="stylesheet" href="../css/contato.css" />
+
+  <link rel="stylesheet" href="../css/components.css" />
 </head>
 
 <body>
@@ -32,13 +34,27 @@
 
   <main id="inicio">
  
-    <section class="contact-mobile">
-      <article>
-        <div>
-          <h2>Fale com a nossa equipe!</h2>
-        </div>
+    <section class="contact">
+
+      <h2 class="contact__tittle">Fale com a nossa equipe!</h2>
+
+      <article class="desktop-icons">
+
+        <a href="https://wa.me/5519982603654" title="Whatsapp">
+          <img src="../img/whatsapp.png" width="100%" height="100%" alt="Nos mande mensagem no Whatsapp!">
+        </a>
+
+        <a href="http://youtube.com/@LjProductions" title="Youtube">
+          <img src="../img/youtube .png" width="100%" height="100%" alt="Se inscreva no nosso canal do Youtube!">
+        </a>
+
+        <a href="https://x.com/Flamengo" title="X">
+          <img src="../img/x.png" width="100%" height="100%" alt="Nos siga no X!">
+        </a>
+
       </article>
-      <form action="mailto:miguelgomesdasilvaaugusto@gmail.com">
+      
+      <form action="mailto:miguelgomesdasilvaaugusto@gmail.com" class="contact__form">
         
         <label for="name" class="contact__label">
           Nome:
@@ -54,22 +70,60 @@
           Cidade:
           <input type="text" id="city" maxlength="100" required class="contact__input">
         </label>
-
+        
         <label for="feedback" class="contact__label">
           Comentário:
-        <textarea id="feedback" placeholder="Deixe seu comentário aqui!"></textarea>
+          <textarea id="feedback" placeholder="Deixe seu comentário aqui!"></textarea>
         </label>
-
+        
         <button type="submit">Enviar</button>
-      
+        
       </form>
-      <article>
-        <img src="../img/whatsapp.png" alt="Nos mande mensagem no Whatsapp!" class="contact__logos">
-        <img src="../img/youtube .png" alt="Se inscreva no nosso canal do Youtube!" class="contact__logos">
-        <img src="../img/x.png" alt="Nos siga no X!" class="contact__logos">
-        <img src="../img/facebook.png" alt="Nos siga no Facebook!" class="contact__logos">
-        <img src="../img/instagram.png" alt="Nos siga no Instagram!" class="contact__logos">
+      
+      <article class="desktop-icons">
+
+        <a href="https://www.facebook.com/JornalDaRecord" title="Facebook">
+          <img src="../img/facebook.png" width="100%" height="100%" alt="Nos siga no Facebook!">
+        </a>
+
+        <a href="https://www.instagram.com/chapecoensereal" title="Instagram">
+          <img src="../img/instagram.png" width="100%" height="100%" alt="Nos siga no Instagram!">
+        </a>
+
+        <a href="https://www.tiktok.com/@siteivinoticias" title="Tiktok">
+          <img src="../img/tiktok.png" width="100%" height="100%" alt="Nos siga no Tiktok!">
+        </a>
+
       </article>
+      
+      <article class="contact__mobile-icons">
+
+        <a href="https://wa.me/5519982603654" title="Whatsapp">
+          <img src="../img/whatsapp.png" width="100%" height="100%" alt="Nos mande mensagem no Whatsapp!">
+        </a>
+
+        <a href="http://youtube.com/@LjProductions" title="Youtube">
+          <img src="../img/youtube .png" width="100%" height="100%" alt="Se inscreva no nosso canal do Youtube!">
+        </a>
+
+        <a href="https://x.com/Flamengo" title="X">
+          <img src="../img/x.png" width="100%" height="100%" alt="Nos siga no X!">
+        </a>
+
+        <a href="https://www.facebook.com/JornalDaRecord" title="Facebook">
+          <img src="../img/facebook.png" width="100%" height="100%" alt="Nos siga no Facebook!">
+        </a>
+
+        <a href="https://www.instagram.com/chapecoensereal" title="Instagram">
+          <img src="../img/instagram.png" width="100%" height="100%" alt="Nos siga no Instagram!">
+        </a>
+
+        <a href="https://www.tiktok.com/@siteivinoticias" title="Tiktok">
+          <img src="../img/tiktok.png" width="100%" height="100%" alt="Nos siga no Tiktok!">
+        </a>
+
+      </article>
+
     </section>
 
   </main>
