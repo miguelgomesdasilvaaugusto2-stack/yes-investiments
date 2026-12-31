@@ -17,8 +17,6 @@
   <link rel="stylesheet" href="../css/style.css" />
 
   <link rel="stylesheet" href="../css/contato.css" />
-
-  <link rel="stylesheet" href="../css/components.css" />
 </head>
 
 <body>
@@ -34,103 +32,123 @@
 
   <main id="inicio">
  
-    <section class="contact">
+    <section class="contact spawn--first-element">
 
-      <h2 class="contact__tittle">Fale com a nossa equipe!</h2>
+      <h2 class="commom__tittle commom__tittle--atcenter">Fale com a nossa equipe!</h2>
 
-      <article class="desktop-icons">
+      <div class="contact__desktop-links">
 
-        <a href="https://wa.me/5519982603654" title="Whatsapp">
-          <img src="../img/whatsapp.png" width="100%" height="100%" alt="Nos mande mensagem no Whatsapp!">
+        <div class="contact__links-divisor">
+          
+          <a href="wa.me/5519982603654" title="Whatsapp" class="contact__link">
+            <img src="../img/whatsapp.png" width="100%" height="100%" alt="Nos mande mensagem no Whatsapp!">
+          </a>
+
+          <a href="https://youtube.com/@LjProductions27" title="Youtube" class="contact__link">
+            <img src="../img/youtube.png" width="100%" height="100%" alt="Se inscreva no nosso canal do Youtube!">
+          </a>
+
+        </div>
+        
+        <a href="https://x.com/CuiabaEC" title="X" class="contact__link">
+          <img src="../img/x.png" width="100%" height="100%" alt="Nos siga no nosso perfil do X!">
         </a>
+        
 
-        <a href="http://youtube.com/@LjProductions" title="Youtube">
-          <img src="../img/youtube .png" width="100%" height="100%" alt="Se inscreva no nosso canal do Youtube!">
-        </a>
+      </div>
 
-        <a href="https://x.com/Flamengo" title="X">
-          <img src="../img/x.png" width="100%" height="100%" alt="Nos siga no X!">
-        </a>
-
-      </article>
-      
       <form action="mailto:miguelgomesdasilvaaugusto@gmail.com" class="contact__form">
+
+        <div class="contact__global-inputs">
+
+          <div class="contact__local-inputs">
         
-        <label for="name" class="contact__label">
-          Nome:
-          <input type="text" id="name" maxlength="100" required class="contact__input">
-        </label>
+            <label for="name" class="contact__label">
+              Nome:
+              <input type="text" id="name" maxlength="100" required class="contact__common-input">
+            </label>
         
-        <label for="email" class="contact__label">
-          Email:
-          <input type="email" id="email" maxlength="150" required class="contact__input">
-        </label>
+            <label for="email" class="contact__label">
+              Email:
+              <input type="email" id="email" maxlength="150" required class="contact__common-input">
+            </label>
         
-        <label for="city" class="contact__label">
-          Cidade:
-          <input type="text" id="city" maxlength="100" required class="contact__input">
-        </label>
-        
-        <label for="feedback" class="contact__label">
-          Comentário:
-          <textarea id="feedback" placeholder="Deixe seu comentário aqui!"></textarea>
-        </label>
-        
-        <button type="submit">Enviar</button>
-        
+            <label for="city" class="contact__label">
+              Cidade:
+              <input type="text" id="city" maxlength="100" required class="contact__common-input">
+            </label>
+                  
+          </div>
+          
+          <textarea id="feedback" placeholder="Seu comentário ou dúvida..." class="contact__input-textarea"></textarea>
+  
+        </div>
+
+        <button type="submit" class="contact__form-submit">Enviar</button>
+          
       </form>
-      
-      <article class="desktop-icons">
 
-        <a href="https://www.facebook.com/JornalDaRecord" title="Facebook">
-          <img src="../img/facebook.png" width="100%" height="100%" alt="Nos siga no Facebook!">
+      <div class="contact__desktop-links contact__desktop-links--at-left">
+        
+        <a href="https://www.facebook.com/p/%C3%8Dbis-Sport-Club-100077421066473/" title="Facebook" class="contact__link">
+          <img src="../img/facebook.png" width="100%" height="100%" alt="Nos siga no nosso perfil do Facebook!">
         </a>
+        
+        <div class="contact__links-divisor">
+          
+          <a href="https://www.instagram.com/hornets/?hl=en" title="Instagram" class="contact__link">
+            <img src="../img/instagram.png" width="100%" height="100%" alt="Nos siga no nosso perfil do Intagram!">
+          </a>
+          
+          
+            <a href="https://www.tiktok.com/@thebollywoodcom" title="Tiktok" class="contact__link">
+            <img src="../img/tiktok.png" width="100%" height="100%" alt="Nos siga no nosso perfil do Tiktok!">
+          </a>
+          
+        </div>
 
-        <a href="https://www.instagram.com/chapecoensereal" title="Instagram">
-          <img src="../img/instagram.png" width="100%" height="100%" alt="Nos siga no Instagram!">
-        </a>
-
-        <a href="https://www.tiktok.com/@siteivinoticias" title="Tiktok">
-          <img src="../img/tiktok.png" width="100%" height="100%" alt="Nos siga no Tiktok!">
-        </a>
-
-      </article>
-      
-      <article class="contact__mobile-icons">
-
-        <a href="https://wa.me/5519982603654" title="Whatsapp">
-          <img src="../img/whatsapp.png" width="100%" height="100%" alt="Nos mande mensagem no Whatsapp!">
-        </a>
-
-        <a href="http://youtube.com/@LjProductions" title="Youtube">
-          <img src="../img/youtube .png" width="100%" height="100%" alt="Se inscreva no nosso canal do Youtube!">
-        </a>
-
-        <a href="https://x.com/Flamengo" title="X">
-          <img src="../img/x.png" width="100%" height="100%" alt="Nos siga no X!">
-        </a>
-
-        <a href="https://www.facebook.com/JornalDaRecord" title="Facebook">
-          <img src="../img/facebook.png" width="100%" height="100%" alt="Nos siga no Facebook!">
-        </a>
-
-        <a href="https://www.instagram.com/chapecoensereal" title="Instagram">
-          <img src="../img/instagram.png" width="100%" height="100%" alt="Nos siga no Instagram!">
-        </a>
-
-        <a href="https://www.tiktok.com/@siteivinoticias" title="Tiktok">
-          <img src="../img/tiktok.png" width="100%" height="100%" alt="Nos siga no Tiktok!">
-        </a>
-
-      </article>
+      </div>
 
     </section>
 
+    <section class="contact__mobile-links spawn--first-element">
+
+      <a href="wa.me/5519982603654" title="Whatsapp" class="contact__link">
+        <img src="../img/whatsapp.png" width="100%" height="100%" alt="Nos mande mensagem no Whatsapp!">
+      </a>
+
+      <a href="https://youtube.com/@LjProductions27" title="Youtube" class="contact__link">
+        <img src="../img/youtube.png" width="100%" height="100%" alt="Se inscreva no nosso canal do Youtube!">
+      </a>
+
+      <a href="https://x.com/CuiabaEC" title="X" class="contact__link">
+        <img src="../img/x.png" width="100%" height="100%" alt="Nos siga no nosso perfil do X!">
+      </a>
+
+      <a href="https://www.facebook.com/p/%C3%8Dbis-Sport-Club-100077421066473/" title="Facebook" class="contact__link">
+        <img src="../img/facebook.png" width="100%" height="100%" alt="Nos siga no nosso perfil do Facebook!">
+      </a>
+
+      <a href="https://www.instagram.com/hornets/?hl=en" title="Instagram" class="contact__link">
+        <img src="../img/instagram.png" width="100%" height="100%" alt="Nos siga no nosso perfil do Intagram!">
+      </a>
+
+      <a href="https://www.tiktok.com/@thebollywoodcom" title="Tiktok" class="contact__link">
+        <img src="../img/tiktok.png" width="100%" height="100%" alt="Nos siga no nosso perfil do Tiktok!">
+      </a>
+
+      </section>
+
   </main>
+
   <footer class="default-footer">
+
     <h2 class="global-logo global-logo--footer">Yes!</h2>
+
     <p>&copy;Todos os direitos reservados</p>
+
   </footer>
+
 </body>
 
 </html>
