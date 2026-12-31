@@ -18,6 +18,7 @@
 
   color: #118800;
   border-radius: 15px;
+  border-shadow: 0 0 20px #fff;
 }
 
 .contact__global-inputs {
