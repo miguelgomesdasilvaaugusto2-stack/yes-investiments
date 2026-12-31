@@ -200,7 +200,7 @@
 
     background-color: #c8e4bd;
     border-radius: 20px;
-    border-shadow: 0 0 20px #fff;
+    box-shadow: 0 0 20px #fff;
 
     margin-top: -260px;
     margin-bottom: -260px;
